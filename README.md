@@ -78,5 +78,18 @@ This resource list is maintained by [Barrkolawole22](https://github.com/Barrkola
 Pull requests welcome. If a link is broken or you want to suggest a resource, open an issue.
 
 ---
+## 🛠 Free PDF Tools
+
+Need to work with PDF files? Use our free online PDF toolkit — no signup required.
+
+| Tool | Description | Link |
+|---|---|---|
+| PDF to Word | Convert PDF to editable Word document | [Use Tool](https://app.pdfmadeazy.com) |
+| Merge PDF | Combine multiple PDFs into one | [Use Tool](https://app.pdfmadeazy.com) |
+| Split PDF | Extract pages from a PDF | [Use Tool](https://app.pdfmadeazy.com) |
+| Compress PDF | Reduce PDF file size | [Use Tool](https://app.pdfmadeazy.com) |
+| PDF to JPG | Convert PDF pages to images | [Use Tool](https://app.pdfmadeazy.com) |
+
+👉 [View all 7 tools at app.pdfmadeazy.com](https://app.pdfmadeazy.com)
 
 *Last updated: May 2026*
